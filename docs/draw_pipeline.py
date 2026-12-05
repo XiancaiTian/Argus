@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the CALFA-KV paper overview as PNG, vector SVG and vector PDF.
+"""Draw the Argus paper overview as PNG, vector SVG and vector PDF.
 
 Requires matplotlib and numpy. All tensors, rankings and scores in the figure
 are schematic, not experimental observations. PNG is exported at 300 dpi.
@@ -333,7 +333,7 @@ def draw_attention():
 
 
 def legend():
-    text(W / 2, 27, 'CALFA-KV', 18, INK, 'bold')
+    text(W / 2, 27, 'Argus', 18, INK, 'bold')
     arrow([(1038, 28), (1076, 28)], INK, .95, head=7)
     text(1089, 28, 'data / updates', 9.0, MUTED, ha='left')
     arrow([(1263, 28), (1301, 28)], BLUE, .95, dashed=True, head=7)
@@ -371,14 +371,14 @@ def main():
         bbox = artist.get_window_extent(renderer)
         if bbox.x0 < bounds.x0 or bbox.x1 > bounds.x1 or bbox.y0 < bounds.y0 or bbox.y1 > bounds.y1:
             raise RuntimeError('Text leaves canvas: ' + artist.get_text())
-    metadata = dict(Title='CALFA-KV', Author='CALFA-KV',
+    metadata = dict(Title='Argus', Author='Argus',
                     Subject='Joint optimization and FAKV TOP-N retention; schematic method diagram')
-    fig.savefig(ROOT / 'calfa_kv_pipeline.png', dpi=300, facecolor=WHITE)
-    fig.savefig(ROOT / 'calfa_kv_pipeline.pdf', facecolor=WHITE, metadata=metadata)
-    svg_path = ROOT / 'calfa_kv_pipeline.svg'
+    fig.savefig(ROOT / 'argus_pipeline.png', dpi=300, facecolor=WHITE)
+    fig.savefig(ROOT / 'argus_pipeline.pdf', facecolor=WHITE, metadata=metadata)
+    svg_path = ROOT / 'argus_pipeline.svg'
     fig.savefig(svg_path, facecolor=WHITE, metadata={
         'Title': metadata['Title'],
-        'Creator': 'CALFA-KV',
+        'Creator': 'Argus',
         'Description': metadata['Subject'],
         'Date': None,
     })

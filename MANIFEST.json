@@ -1,5 +1,5 @@
 {
-  "method": "CALFA-KV",
+  "method": "Argus",
   "core_parts": [
     "joint_optimization",
     "fakv"
@@ -16,8 +16,8 @@
     },
     {
       "path": "EXPERIMENT.md",
-      "bytes": 470,
-      "sha256": "b5a3e4fe8d477192107d6a45c40425b6e9b0a4295afb68fad25b573df294fcd5"
+      "bytes": 568,
+      "sha256": "00f2fb874c6b3d33e3e18bafd15e4610a086edb0820c3ba842e74c34deead981"
     },
     {
       "path": "LICENSE",
@@ -31,13 +31,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 29842,
-      "sha256": "a26a22cf8b71cca20bc72c92638a8605d27c2985dae0b89c93b42582f5f089e4"
+      "bytes": 35970,
+      "sha256": "c836fc903b65ebc0dd69ee13c708199f6cd0f4ff3c3bb1474e3efcbd76c38fcc"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 2871,
-      "sha256": "182392dab294a45a48b9603a70e2d36f6cc1b31fd26fffa4da9817f322256f7e"
+      "bytes": 3518,
+      "sha256": "16fb6ed3ed820729aea159a3ce4a7c2221b36a10b893d936a30bd6579a50ec88"
     },
     {
       "path": "SOURCE_ASSET_PROVENANCE.json",
@@ -91,8 +91,8 @@
     },
     {
       "path": "backend/README.md",
-      "bytes": 504,
-      "sha256": "96eeeba93361358444f93943487f18bc48fdf39753751d139824f90b09b3614e"
+      "bytes": 619,
+      "sha256": "fbd9dc0b31ee276deab55d9842af716038d38bfe7028db540d69911588d191e5"
     },
     {
       "path": "backend/kvquant/LICENSE",
@@ -11815,29 +11815,29 @@
       "sha256": "d96fa82f5d74d99fad202cbe4b3e28129ac407667a65a3185c1c613afff06e68"
     },
     {
-      "path": "docs/calfa_kv_pipeline.pdf",
-      "bytes": 58148,
-      "sha256": "4baf083ed96832a7e9bc70cd390b2e7a52b4ca437cfa18430ccf31a86815d91f"
+      "path": "docs/argus_pipeline.pdf",
+      "bytes": 58082,
+      "sha256": "845770bb92e04b581134ae8b813ac4f1ff4dc46ade39c69ac46033129da4c04b"
     },
     {
-      "path": "docs/calfa_kv_pipeline.png",
-      "bytes": 716922,
-      "sha256": "1f1044b60fc30405feebf61faa3c90e37b0d03664b071045bece7ed4e3b5e10b"
+      "path": "docs/argus_pipeline.png",
+      "bytes": 669712,
+      "sha256": "bb5832a5a5c31c72861d2976c8c7d942bd793ad77176bd2fa112eca436637d3f"
     },
     {
-      "path": "docs/calfa_kv_pipeline.svg",
-      "bytes": 257275,
-      "sha256": "6b3dfa282da2bbfadfc360fb5e2b22de6b35a6902c8b7ec841655f74f561ac5b"
+      "path": "docs/argus_pipeline.svg",
+      "bytes": 278313,
+      "sha256": "ffe8a736bc04e63939413a87c75a6fba698d731811e6b8387f82e1200f72d097"
     },
     {
       "path": "docs/draw_pipeline.py",
-      "bytes": 18042,
-      "sha256": "a75ca7b60b7067d1757ebf42919c64ff4a6b1f8d1493ed8315cb1e0491afe3e8"
+      "bytes": 18018,
+      "sha256": "5a7f8d60ddfe9062c8a02700acdfbc7d1d5d01e87873a4df3b74062fe336b49f"
     },
     {
       "path": "fakv/README.md",
-      "bytes": 1664,
-      "sha256": "6ad14d400496a28836a8c53e285b425d0190d9fa4597f490d41120acb4ba9e8c"
+      "bytes": 2084,
+      "sha256": "ad35207ebf8ecdab271dc0f83082f260a536bc6d09c09554dc21755cdfd646b5"
     },
     {
       "path": "fakv/calfa_anchor_cache.py",
@@ -11866,8 +11866,8 @@
     },
     {
       "path": "joint_optimization/README.md",
-      "bytes": 4568,
-      "sha256": "b6722834a5d16ff7a6b3a3bdce179a58a87e5990321b35fda51f9dcf2515933a"
+      "bytes": 5386,
+      "sha256": "7350a22f065fc5a927f0e017caf4baa67543592419dc1c3a47ab4df8c7dc8dcd"
     },
     {
       "path": "joint_optimization/config.schema.json",
@@ -11886,8 +11886,8 @@
     },
     {
       "path": "joint_optimization/coordinates/README.md",
-      "bytes": 6465,
-      "sha256": "aa7a777f9ba66e252731a58c879289ffecc656f30a53b31b166bd8bf339019f4"
+      "bytes": 7984,
+      "sha256": "a6e27b7498122bf6c7aa73d22c60a48023c74090c8a44258d0a0a2004fe04570"
     },
     {
       "path": "joint_optimization/coordinates/attention_proxy.py",
@@ -12066,8 +12066,8 @@
     },
     {
       "path": "pipeline/README.md",
-      "bytes": 3545,
-      "sha256": "7c8324212750c14e6abbc33445c6235d52c7e442738ea76316f1c7afc31a4658"
+      "bytes": 4137,
+      "sha256": "8752e0a2c4bf6998fcf39bf018e3c20d47e8a016ebffbf959d36937f9dc58640"
     },
     {
       "path": "pipeline/config.example.json",

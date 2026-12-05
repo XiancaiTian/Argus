@@ -1,4 +1,4 @@
-# CALFA-KV Joint Optimization
+# Argus Joint Optimization
 
 Joint optimization is the first part of the method. It combines channel coordinates, dynamic magnitude, grouping, and codebook construction in one offline recipe, then uses post-projection attention output error to jointly learn the center, radial parameters, and K/V codebooks. FAKV Anchor56 uses the resulting frozen assets.
 

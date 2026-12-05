@@ -1,4 +1,4 @@
-# CALFA-KV Coordinates and Initialization
+# Argus Coordinates and Initialization
 
 This directory implements coordinate construction and discrete optimization within joint optimization. Channel scaling, magnitude storage, grouping selection, and finite-capacity codebook fitting form a single numerical workflow within joint optimization.
 
@@ -101,7 +101,7 @@ The next stage uses a similar output calibration objective that includes μ/A. I
 | [initialization/](initialization/) | The zero-center initialization assets for this configuration |
 | [inputs/](inputs/) | Fixed original and template-wrapped windows, with an input manifest |
 
-Run the following commands from the CALFA-KV root.
+Run the following commands from the Argus root.
 
 ```bash
 python3 joint_optimization/coordinates/verify.py --assets

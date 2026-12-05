@@ -1,4 +1,4 @@
-# CALFA-KV End-to-End Workflow
+# Argus End-to-End Workflow
 
 The two core components are joint optimization and FAKV Anchor56. This directory connects their execution. Train and freeze a set of assets, use those same assets to calibrate Anchor Fisher, then launch attention with both quantized history and Anchors.
 
@@ -36,7 +36,7 @@ Training and replay run in separate processes. Export requires 36 valid per-laye
 
 ## Shared runtime
 
-[backend/](../backend/) serves both native output verification for joint optimization and FAKV inference. Training runs with Anchors disabled. The serving entry point configures CALFA-KV directly.
+[backend/](../backend/) serves both native output verification for joint optimization and FAKV inference. Training runs with Anchors disabled. The serving entry point configures Argus directly.
 
 | Code | Integration point |
 |---|---|

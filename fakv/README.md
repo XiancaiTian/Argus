@@ -1,4 +1,4 @@
-# CALFA-KV FAKV Anchor56
+# Argus FAKV Anchor56
 
 FAKV uses the frozen assets produced by joint optimization, calibrates Anchor Fisher separately, and maintains up to 56 high-precision positions in quantized history per request, layer, and KV head.
 
